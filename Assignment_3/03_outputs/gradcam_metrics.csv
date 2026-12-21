@@ -1,0 +1,8 @@
+test_index,quadrant,filename,prob_pneu,gradcam_area_ge05,gradcam_norm_entropy
+623,TP,person99_bacteria_474.jpeg,1.0,0.0254,0.7756
+234,TP,person100_bacteria_475.jpeg,1.0,0.0075,0.8149
+63,TN,IM-0103-0001.jpeg,0.0,0.0674,0.8852
+185,TN,NORMAL2-IM-0321-0001.jpeg,0.0,0.0856,0.9235
+62,FP,IM-0102-0001.jpeg,1.0,0.0072,0.6647
+16,FP,IM-0022-0001.jpeg,1.0,0.0179,0.8315
+391,FN,person154_bacteria_728.jpeg,0.0022,0.1528,0.9654

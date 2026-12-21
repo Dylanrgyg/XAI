@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "dev_unique_groups": 2861,
+  "train_val_md5_overlap": 0,
+  "train_val_group_overlap": 0,
+  "dev_vs_official_test_md5_overlap": 0,
+  "dev_vs_official_test_group_overlap": 170,
+  "counts": {
+    "NORMAL": {
+      "train": 1074,
+      "val": 275,
+      "test": 234,
+      "All": 1583
+    },
+    "PNEUMONIA": {
+      "train": 3091,
+      "val": 792,
+      "test": 390,
+      "All": 4273
+    },
+    "All": {
+      "train": 4165,
+      "val": 1067,
+      "test": 624,
+      "All": 5856
+    }
+  }
+}

@@ -1,0 +1,8 @@
+test_index,quadrant,filename,filepath,label,class_name,VGG16_prob_pneu,VGG16_pred
+623,TP,person99_bacteria_474.jpeg,/content/cxr_raw/chest_xray/chest_xray/test/PNEUMONIA/person99_bacteria_474.jpeg,1,PNEUMONIA,1.0,1
+234,TP,person100_bacteria_475.jpeg,/content/cxr_raw/chest_xray/chest_xray/test/PNEUMONIA/person100_bacteria_475.jpeg,1,PNEUMONIA,1.0,1
+63,TN,IM-0103-0001.jpeg,/content/cxr_raw/chest_xray/chest_xray/test/NORMAL/IM-0103-0001.jpeg,0,NORMAL,1.7361089232892366e-09,0
+185,TN,NORMAL2-IM-0321-0001.jpeg,/content/cxr_raw/chest_xray/chest_xray/test/NORMAL/NORMAL2-IM-0321-0001.jpeg,0,NORMAL,4.0879381657532576e-08,0
+62,FP,IM-0102-0001.jpeg,/content/cxr_raw/chest_xray/chest_xray/test/NORMAL/IM-0102-0001.jpeg,0,NORMAL,1.0,1
+16,FP,IM-0022-0001.jpeg,/content/cxr_raw/chest_xray/chest_xray/test/NORMAL/IM-0022-0001.jpeg,0,NORMAL,1.0,1
+391,FN,person154_bacteria_728.jpeg,/content/cxr_raw/chest_xray/chest_xray/test/PNEUMONIA/person154_bacteria_728.jpeg,1,PNEUMONIA,0.0022195451892912,0

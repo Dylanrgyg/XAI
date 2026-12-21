@@ -1,0 +1,6 @@
+{
+  "selection_criterion": "Validation Macro F1 (zero test-set peeking)",
+  "best_model": "VGG16",
+  "best_val_macro_f1": 0.9831,
+  "best_test_macro_f1": 0.7347
+}

@@ -1,0 +1,10 @@
+{
+  "train_counts": {
+    "NORMAL": 1074,
+    "PNEUMONIA": 3091
+  },
+  "weights": {
+    "NORMAL": 1.939013,
+    "PNEUMONIA": 0.67373
+  }
+}

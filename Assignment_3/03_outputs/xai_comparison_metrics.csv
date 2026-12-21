@@ -1,0 +1,8 @@
+test_index,quadrant,filename,target_class,gradcam_del_drop_20pct,lime_del_drop_20pct,spearman_corr
+623,TP,person99_bacteria_474.jpeg,PNEUMONIA,0.0782,0.0,0.0094
+234,TP,person100_bacteria_475.jpeg,PNEUMONIA,0.0,0.0,0.1694
+63,TN,IM-0103-0001.jpeg,NORMAL,0.0,0.0,0.1835
+185,TN,NORMAL2-IM-0321-0001.jpeg,NORMAL,0.0006,0.0072,0.5811
+62,FP,IM-0102-0001.jpeg,PNEUMONIA,0.081,0.0012,0.0121
+16,FP,IM-0022-0001.jpeg,PNEUMONIA,0.0,0.0,0.0419
+391,FN,person154_bacteria_728.jpeg,NORMAL,0.085,0.9022,0.2555
